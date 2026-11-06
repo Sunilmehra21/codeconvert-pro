@@ -48,21 +48,11 @@ CodeConvert Pro is a **self-hosted** web app that brings together a handful of e
 
 ## 🖥️ Screenshots
 
-> *Dark mode — Decode tab*
+> *Light mode — Convert tab*
 
-```
-┌──────────────────────────────────────────────────────────────────────────────┐
-│  CodeConvert Pro  [no account needed]          ● OpenRouter · qwen3-8b  ⚙  │
-├──────────────────────────────────────────────────────────────────────────────┤
-│  Decode  Deobfuscate  Convert  Explain  Comment  Beautify       From: JS    │
-├────────────────────────────┬──────────┬────────────────────────────────────┤
-│  Source · JavaScript       │          │  Output · JavaScript               │
-│                            │  Decode  │                                    │
-│  var _0x1a=["log","hello"];│  ──────► │  console.log("hello");             │
-│  console[_0x1a[0]](_0x1a  │          │                                    │
-│  [1]);                     │          │                                    │
-└────────────────────────────┴──────────┴────────────────────────────────────┘
-```
+<img width="1916" height="865" alt="image" src="https://github.com/user-attachments/assets/bce0069c-3aac-44f4-94f4-2f105661c9b6" />
+
+
 
 ---
 
