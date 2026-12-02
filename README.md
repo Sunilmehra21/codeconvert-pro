@@ -4,14 +4,16 @@
 
 # CodeConvert Pro
 
-**The local, AI-powered code Swiss-army knife — deobfuscate, convert, explain, comment, beautify.**  
+**Free, self-hosted AI code converter, JavaScript deobfuscator, code explainer and beautifier.**
+
+[Project website](https://sunilmehra21.github.io/codeconvert-pro/) · [Installation](#-quick-start) · [MIT License](LICENSE)  
 No account. No limits. Bring your own API key.
 
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-61dafb?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
-[![License: Personal](https://img.shields.io/badge/License-Free%20%26%20Open-brightgreen)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen)](LICENSE)
 
 </div>
 
@@ -19,7 +21,9 @@ No account. No limits. Bring your own API key.
 
 ## ✨ What is this?
 
-CodeConvert Pro is a **self-hosted** web app that brings together a handful of everyday dev tasks in one clean interface:
+CodeConvert Pro is a **free, MIT-licensed, self-hosted developer tool** for converting source code between 25+ programming languages, decoding obfuscated JavaScript, explaining unfamiliar code, adding comments and formatting source files. It supports local AI models and bring-your-own-key cloud providers. Decode and beautify run locally without an AI service.
+
+Choose from six modes:
 
 | Mode | What it does | AI? |
 |------|-------------|-----|
@@ -187,7 +191,7 @@ Issues and PRs are welcome! This is a personal/free tool — keep changes focuse
 
 ## 📄 License
 
-Free to use and modify. No warranty.
+Released under the [MIT License](LICENSE). Free to use and modify, subject to the license terms. No warranty.
 
 ---
 
