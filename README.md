@@ -14,47 +14,10 @@ No account. No limits. Bring your own API key.
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen)](LICENSE)
-[![Latest release](https://img.shields.io/github/v/release/Sunilmehra21/codeconvert-pro?label=release)](https://github.com/Sunilmehra21/codeconvert-pro/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/Sunilmehra21/codeconvert-pro/total?label=downloads)](https://github.com/Sunilmehra21/codeconvert-pro/releases)
-
-[![⚡ Offline Decode](https://img.shields.io/badge/%E2%9A%A1_Offline_Decode-374151)](#%E2%9C%A8-what-is-this)
-[![🌐 25+ Languages](https://img.shields.io/badge/%F0%9F%8C%90_25%2B_Languages-374151)](#-key-features)
-[![🦙 Works with Ollama](https://img.shields.io/badge/%F0%9F%A6%99_Works_with_Ollama-374151)](#-add-your-first-ai-provider)
-[![🔑 BYOK & Local History](https://img.shields.io/badge/%F0%9F%94%91_BYOK_%26_Local_History-374151)](#-key-features)
-[![📜 MIT Licensed](https://img.shields.io/badge/%F0%9F%93%9C_MIT_Licensed-374151)](LICENSE)
-[![⚡ Streaming Responses](https://img.shields.io/badge/%E2%9A%A1_Streaming_Responses-374151)](#-key-features)
-[![🎨 Syntax Highlighting](https://img.shields.io/badge/%F0%9F%8E%A8_Syntax_Highlighting-374151)](#-key-features)
-[![🌙 Dark Mode Included](https://img.shields.io/badge/%F0%9F%8C%99_Dark_Mode_Included-374151)](#-key-features)
-
-[![⭐ Star this repo](https://img.shields.io/github/stars/Sunilmehra21/codeconvert-pro?style=social&label=%E2%AD%90%20Star)](https://github.com/Sunilmehra21/codeconvert-pro/stargazers)
-[![🍴 Fork it](https://img.shields.io/badge/%F0%9F%8D%B4_Fork_it-374151)](https://github.com/Sunilmehra21/codeconvert-pro/fork)
-[![🚀 Clone & Run](https://img.shields.io/badge/%F0%9F%9A%80_Clone_%26_Run-374151)](#-quick-start)
-[![📦 Repo Stats](https://img.shields.io/badge/%F0%9F%93%A6_Repo_Stats-374151)](#-repo-stats--traffic)
-[![🐛 Report an Issue](https://img.shields.io/badge/%F0%9F%90%9B_Report_an_Issue-374151)](https://github.com/Sunilmehra21/codeconvert-pro/issues)
+[![Latest release](https://img.shields.io/github/v/release/Sunilmehra21/codeconvert-pro?label=Release)](https://github.com/Sunilmehra21/codeconvert-pro/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Sunilmehra21/codeconvert-pro/total?label=Downloads)](https://github.com/Sunilmehra21/codeconvert-pro/releases)
 
 </div>
-
----
-
-## 📦 Repo Stats & Traffic
-
-GitHub does **not** expose download/clone counts through public badges — the numbers live on the repo's **Graphs → Traffic** page (visible to the repo owner):
-
-| What you want | Where to see it |
-|---------------|-----------------|
-| ⭐ **Total stars** | Live social badge below + [stargazers page](https://github.com/Sunilmehra21/codeconvert-pro/stargazers) |
-| 🍴 **Forks** | Live social badge below + [fork network](https://github.com/Sunilmehra21/codeconvert-pro/network/members) |
-| 👀 **Watchers** | Live social badge below |
-| 📥 **Total clones & downloads** (last 14 days) | **[Graphs → Traffic](https://github.com/Sunilmehra21/codeconvert-pro/graphs/traffic)** — shows unique visitors, git clones, and downloads of the ZIP from the Code button |
-| 📦 **Release asset downloads** | [Releases page](https://github.com/Sunilmehra21/codeconvert-pro/releases) — if you publish releases, each asset gets a download counter |
-
-[![GitHub stars](https://img.shields.io/github/stars/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/network/members)
-[![GitHub watchers](https://img.shields.io/github/watchers/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/watchers)
-[![GitHub issues](https://img.shields.io/github/issues/Sunilmehra21/codeconvert-pro)](https://github.com/Sunilmehra21/codeconvert-pro/issues)
-[![GitHub last commit](https://img.shields.io/github/last-commit/Sunilmehra21/codeconvert-pro)](https://github.com/Sunilmehra21/codeconvert-pro/commits/main)
-
----
 
 ## ✨ What is this?
 
