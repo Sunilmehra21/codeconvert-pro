@@ -14,6 +14,8 @@ No account. No limits. Bring your own API key.
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/Sunilmehra21/codeconvert-pro?label=release)](https://github.com/Sunilmehra21/codeconvert-pro/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/Sunilmehra21/codeconvert-pro/total?label=downloads)](https://github.com/Sunilmehra21/codeconvert-pro/releases)
 
 [![⚡ Offline Decode](https://img.shields.io/badge/%E2%9A%A1_Offline_Decode-374151)](#%E2%9C%A8-what-is-this)
 [![🌐 25+ Languages](https://img.shields.io/badge/%F0%9F%8C%90_25%2B_Languages-374151)](#-key-features)
