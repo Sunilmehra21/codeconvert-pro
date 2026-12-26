@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Sunilmehra21/codeconvert-pro/main/app/icon.svg" width="72" alt="CodeConvert Pro icon" />
+<img src="https://sunilmehra21.github.io/codeconvert-pro/icon.svg" width="72" alt="CodeConvert Pro icon" />
 
 # CodeConvert Pro
 
