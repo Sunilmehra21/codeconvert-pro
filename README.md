@@ -15,6 +15,15 @@ No account. No limits. Bring your own API key.
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06b6d4?logo=tailwindcss)](https://tailwindcss.com/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-brightgreen)](LICENSE)
 
+[![⚡ Offline Decode](https://img.shields.io/badge/%E2%9A%A1_Offline_Decode-374151)](#%E2%9C%A8-what-is-this)
+[![🌐 25+ Languages](https://img.shields.io/badge/%F0%9F%8C%90_25%2B_Languages-374151)](#-key-features)
+[![🦙 Works with Ollama](https://img.shields.io/badge/%F0%9F%A6%99_Works_with_Ollama-374151)](#-add-your-first-ai-provider)
+[![🔑 BYOK & Local History](https://img.shields.io/badge/%F0%9F%94%91_BYOK_%26_Local_History-374151)](#-key-features)
+[![📜 MIT Licensed](https://img.shields.io/badge/%F0%9F%93%9C_MIT_Licensed-374151)](LICENSE)
+[![⚡ Streaming Responses](https://img.shields.io/badge/%E2%9A%A1_Streaming_Responses-374151)](#-key-features)
+[![🎨 Syntax Highlighting](https://img.shields.io/badge/%F0%9F%8E%A8_Syntax_Highlighting-374151)](#-key-features)
+[![🌙 Dark Mode Included](https://img.shields.io/badge/%F0%9F%8C%99_Dark_Mode_Included-374151)](#-key-features)
+
 </div>
 
 ---
