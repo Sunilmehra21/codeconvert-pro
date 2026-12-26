@@ -24,7 +24,33 @@ No account. No limits. Bring your own API key.
 [![🎨 Syntax Highlighting](https://img.shields.io/badge/%F0%9F%8E%A8_Syntax_Highlighting-374151)](#-key-features)
 [![🌙 Dark Mode Included](https://img.shields.io/badge/%F0%9F%8C%99_Dark_Mode_Included-374151)](#-key-features)
 
+[![⭐ Star this repo](https://img.shields.io/github/stars/Sunilmehra21/codeconvert-pro?style=social&label=%E2%AD%90%20Star)](https://github.com/Sunilmehra21/codeconvert-pro/stargazers)
+[![🍴 Fork it](https://img.shields.io/badge/%F0%9F%8D%B4_Fork_it-374151)](https://github.com/Sunilmehra21/codeconvert-pro/fork)
+[![🚀 Clone & Run](https://img.shields.io/badge/%F0%9F%9A%80_Clone_%26_Run-374151)](#-quick-start)
+[![📦 Repo Stats](https://img.shields.io/badge/%F0%9F%93%A6_Repo_Stats-374151)](#-repo-stats--traffic)
+[![🐛 Report an Issue](https://img.shields.io/badge/%F0%9F%90%9B_Report_an_Issue-374151)](https://github.com/Sunilmehra21/codeconvert-pro/issues)
+
 </div>
+
+---
+
+## 📦 Repo Stats & Traffic
+
+GitHub does **not** expose download/clone counts through public badges — the numbers live on the repo's **Graphs → Traffic** page (visible to the repo owner):
+
+| What you want | Where to see it |
+|---------------|-----------------|
+| ⭐ **Total stars** | Live social badge below + [stargazers page](https://github.com/Sunilmehra21/codeconvert-pro/stargazers) |
+| 🍴 **Forks** | Live social badge below + [fork network](https://github.com/Sunilmehra21/codeconvert-pro/network/members) |
+| 👀 **Watchers** | Live social badge below |
+| 📥 **Total clones & downloads** (last 14 days) | **[Graphs → Traffic](https://github.com/Sunilmehra21/codeconvert-pro/graphs/traffic)** — shows unique visitors, git clones, and downloads of the ZIP from the Code button |
+| 📦 **Release asset downloads** | [Releases page](https://github.com/Sunilmehra21/codeconvert-pro/releases) — if you publish releases, each asset gets a download counter |
+
+[![GitHub stars](https://img.shields.io/github/stars/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/network/members)
+[![GitHub watchers](https://img.shields.io/github/watchers/Sunilmehra21/codeconvert-pro?style=social)](https://github.com/Sunilmehra21/codeconvert-pro/watchers)
+[![GitHub issues](https://img.shields.io/github/issues/Sunilmehra21/codeconvert-pro)](https://github.com/Sunilmehra21/codeconvert-pro/issues)
+[![GitHub last commit](https://img.shields.io/github/last-commit/Sunilmehra21/codeconvert-pro)](https://github.com/Sunilmehra21/codeconvert-pro/commits/main)
 
 ---
 
